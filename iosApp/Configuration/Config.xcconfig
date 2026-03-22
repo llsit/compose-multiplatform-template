@@ -1,0 +1,7 @@
+TEAM_ID=
+
+PRODUCT_NAME=Composemultiplatformtemplate
+PRODUCT_BUNDLE_IDENTIFIER=com.llsit.compose_multiplatform_template.Composemultiplatformtemplate$(TEAM_ID)
+
+CURRENT_PROJECT_VERSION=1
+MARKETING_VERSION=1.0
